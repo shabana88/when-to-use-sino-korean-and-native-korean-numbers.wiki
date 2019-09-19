@@ -1,0 +1,1 @@
+[when to use sino korean and native korean numbers](https://www.ecdhub.com/korean-numbers-counting-numbers/)
